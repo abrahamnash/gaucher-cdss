@@ -1,0 +1,45 @@
+{
+ "limits": {
+  "fat": 3.4,
+  "deadMl": 1.6,
+  "deadShare": 0.15,
+  "real": {
+   "fat": 3.4,
+   "deadMl": 8.1,
+   "deadShare": 0.15
+  }
+ },
+ "ai": {
+  "weights": "85,771",
+  "madePeople": 660,
+  "realTrain": 118
+ },
+ "shapes": {
+  "worst": 0.5,
+  "single": 16
+ },
+ "made": {
+  "n": 40,
+  "marrow": "0.99",
+  "dead": "0.93",
+  "spots": "78 of 80"
+ },
+ "real": {
+  "n": 33,
+  "marrow": "0.92",
+  "marrowLow": "0.38",
+  "dead": "0.79",
+  "deadHalf": "0.60 to 0.86",
+  "poor": 6,
+  "falseN": 6,
+  "falseMax": 24,
+  "found": "89",
+  "changeErr": "8.1"
+ },
+ "retest": {
+  "n": 40,
+  "inside": 37,
+  "sharePct": 15,
+  "fat": "0.4"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "worst": 0.5,
+ "single": 16,
+ "rows": [
+  {
+   "shape": "ball, 12 mm radius",
+   "voxel_mm": "2.4 x 2.4 x 6",
+   "ml": 7.24,
+   "average_error_pct": -0.3,
+   "worst_position_pct": 7.4
+  },
+  {
+   "shape": "ball, 18 mm radius",
+   "voxel_mm": "2.4 x 2.4 x 6",
+   "ml": 24.43,
+   "average_error_pct": 0,
+   "worst_position_pct": 4
+  },
+  {
+   "shape": "ball, 26 mm radius",
+   "voxel_mm": "2.4 x 2.4 x 6",
+   "ml": 73.62,
+   "average_error_pct": 0,
+   "worst_position_pct": 0.8
+  },
+  {
+   "shape": "egg, 14 x 30 x 12 mm",
+   "voxel_mm": "2.4 x 2.4 x 6",
+   "ml": 21.11,
+   "average_error_pct": 0.4,
+   "worst_position_pct": 5.9
+  },
+  {
+   "shape": "rod, 9 mm radius, 80 mm",
+   "voxel_mm": "2.4 x 2.4 x 6",
+   "ml": 20.36,
+   "average_error_pct": 0.3,
+   "worst_position_pct": 16
+  },
+  {
+   "shape": "tilted egg, 16 x 34 x 13 mm",
+   "voxel_mm": "2.4 x 2.4 x 6",
+   "ml": 29.62,
+   "average_error_pct": 0.3,
+   "worst_position_pct": 2.4
+  },
+  {
+   "shape": "ball, 12 mm radius",
+   "voxel_mm": "1.2 x 1.2 x 4",
+   "ml": 7.24,
+   "average_error_pct": -0.5,
+   "worst_position_pct": 3.2
+  },
+  {
+   "shape": "ball, 18 mm radius",
+   "voxel_mm": "1.2 x 1.2 x 4",
+   "ml": 24.43,
+   "average_error_pct": -0.1,
+   "worst_position_pct": 1.1
+  },
+  {
+   "shape": "ball, 26 mm radius",
+   "voxel_mm": "1.2 x 1.2 x 4",
+   "ml": 73.62,
+   "average_error_pct": 0,
+   "worst_position_pct": 0.6
+  },
+  {
+   "shape": "egg, 14 x 30 x 12 mm",
+   "voxel_mm": "1.2 x 1.2 x 4",
+   "ml": 21.11,
+   "average_error_pct": 0,
+   "worst_position_pct": 2.9
+  },
+  {
+   "shape": "rod, 9 mm radius, 80 mm",
+   "voxel_mm": "1.2 x 1.2 x 4",
+   "ml": 20.36,
+   "average_error_pct": 0.3,
+   "worst_position_pct": 8.1
+  },
+  {
+   "shape": "tilted egg, 16 x 34 x 13 mm",
+   "voxel_mm": "1.2 x 1.2 x 4",
+   "ml": 29.62,
+   "average_error_pct": 0,
+   "worst_position_pct": 0.6
+  },
+  {
+   "shape": "ball, 12 mm radius",
+   "voxel_mm": "1 x 1 x 2",
+   "ml": 7.24,
+   "average_error_pct": 0,
+   "worst_position_pct": 0.9
+  },
+  {
+   "shape": "ball, 18 mm radius",
+   "voxel_mm": "1 x 1 x 2",
+   "ml": 24.43,
+   "average_error_pct": 0,
+   "worst_position_pct": 0.4
+  },
+  {
+   "shape": "ball, 26 mm radius",
+   "voxel_mm": "1 x 1 x 2",
+   "ml": 73.62,
+   "average_error_pct": 0,
+   "worst_position_pct": 0.2
+  },
+  {
+   "shape": "egg, 14 x 30 x 12 mm",
+   "voxel_mm": "1 x 1 x 2",
+   "ml": 21.11,
+   "average_error_pct": -0.1,
+   "worst_position_pct": 0.6
+  },
+  {
+   "shape": "rod, 9 mm radius, 80 mm",
+   "voxel_mm": "1 x 1 x 2",
+   "ml": 20.36,
+   "average_error_pct": -0.3,
+   "worst_position_pct": 4.9
+  },
+  {
+   "shape": "tilted egg, 16 x 34 x 13 mm",
+   "voxel_mm": "1 x 1 x 2",
+   "ml": 29.62,
+   "average_error_pct": 0.1,
+   "worst_position_pct": 0.6
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+/* Runs the tool itself, not the training code, on held-out real scans prepared by train/real.py.
+   node train/evaluate_real.js <folder> <output.jsonl>    each scan: name.json {dim,vox} + name.u8 (picture, then outline) */
+const {Engine:E}=require('../tool/engine.js'),fs=require('fs');E.load(JSON.parse(fs.readFileSync(__dirname+'/../tool/net.json')));const[dir,out]=process.argv.slice(2),fd=fs.openSync(out,'w');
+for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')).sort()){const h=JSON.parse(fs.readFileSync(dir+'/'+f)),b=fs.readFileSync(dir+'/'+f.replace('.json','.u8')),n=h.dim[0]*h.dim[1]*h.dim[2],v={t1:Float32Array.from(b.subarray(0,n)),dim:h.dim,vox:h.vox},T=b.subarray(n,2*n),q=E.prepare(v),lab=new Uint8Array(n);
+  for(let z=0;z<v.dim[2];z++)E.outlineSlice(v,q,z,lab);E.tidy(v,lab);const c={};for(const k of[1,2]){let a=0,t=0,i=0;for(let j=0;j<n;j++){const x=k===1?lab[j]>0:lab[j]===2,y=k===1?T[j]>0:T[j]===2;a+=x;t+=y;i+=x&&y}c['overlap'+k]=a+t?2*i/(a+t):null}
+  const u=v.vox[0]*v.vox[1]*v.vox[2]/1000,cnt=(A,g)=>{let s=0;for(let j=0;j<n;j++)s+=g(A[j]);return s*u};fs.writeSync(fd,JSON.stringify({name:f.replace('.json',''),...c,bone:cnt(lab,x=>x>0),boneT:cnt(T,x=>x>0),dead:cnt(lab,x=>x===2),deadT:cnt(T,x=>x===2)})+'\n')}
