@@ -1,12 +1,23 @@
 [
  {
+  "a": "Aparisi Gómez",
+  "y": 2026,
+  "t": "T1-based MRI methods for quantitative assessment of bone marrow fat: a systematic review",
+  "j": "Eur Radiol Exp",
+  "d": "10.1186/s41747-026-00865-1",
+  "w": "Review of 21 studies: ordinary T1 scans cannot replace a true fat map",
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
   "a": "Basiri",
   "y": 2023,
   "t": "Osteonecrosis in Gaucher disease in the era of multiple therapies: Biomarker set for risk stratification from a tertiary referral center",
   "j": "Elife",
   "d": "10.7554/eLife.87537",
   "w": "Yale, 155 patients: how often osteonecrosis happens on treatment, GlcSph cut-offs, risk from past osteonecrosis and genes",
-  "l": "Parts of the full paper"
+  "l": "Parts of the full paper",
+  "g": "Osteonecrosis"
  },
  {
   "a": "Belmatoug",
@@ -15,7 +26,18 @@
   "j": "Eur J Intern Med",
   "d": "10.1016/j.ejim.2016.07.011",
   "w": "The gene test needed before the oral drug",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Treatment"
+ },
+ {
+  "a": "Bengherbia",
+  "y": 2024,
+  "t": "A Real-World Investigation of MRI Changes in Bone in Patients with Type 1 Gaucher Disease Treated with Velaglucerase Alfa: The EIROS Study",
+  "j": "JCM",
+  "d": "10.3390/jcm13102926",
+  "w": "France, 20 patients: how few everyday scans were good enough to score",
+  "l": "Summary",
+  "g": "Marrow and MRI"
  },
  {
   "a": "Beydon",
@@ -24,7 +46,8 @@
   "j": "J Intern Med",
   "d": "10.1111/joim.70079",
   "w": "What happened when stable adults spaced out their infusions",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Treatment"
  },
  {
   "a": "Biegstraaten",
@@ -33,7 +56,18 @@
   "j": "Blood Cells Mol Dis",
   "d": "10.1016/j.bcmd.2016.10.008",
   "w": "European treatment goals for blood counts and bone",
-  "l": "Tables and a summary"
+  "l": "Tables and a summary",
+  "g": "Treatment"
+ },
+ {
+  "a": "Camou",
+  "y": 2025,
+  "t": "French national diagnosis and care protocol (Protocole National De Diagnostic et de Soins; PNDS): Gaucher disease",
+  "j": "Orphanet J Rare Dis",
+  "d": "10.1186/s13023-025-03980-1",
+  "w": "France's national protocol: reasons to start, what to check after a change, and how often to follow up",
+  "l": "Parts of the full paper",
+  "g": "Treatment"
  },
  {
   "a": "D'Amore",
@@ -42,7 +76,48 @@
   "j": "Orphanet J Rare Dis",
   "d": "10.1186/s13023-021-02034-6",
   "w": "UK, 250 patients: osteonecrosis with and without treatment; fractures",
-  "l": "Parts of the full paper"
+  "l": "Parts of the full paper",
+  "g": "Osteonecrosis"
+ },
+ {
+  "a": "D'Amore",
+  "y": 2023,
+  "t": "Radiographic Cortical Thickness Index Predicts Fragility Fracture in Gaucher Disease",
+  "j": "Radiology",
+  "d": "10.1148/radiol.212779",
+  "w": "247 patients: a plain thigh X-ray predicted later breaks better than bone density",
+  "l": "Summary",
+  "g": "Fractures"
+ },
+ {
+  "a": "D'Amore",
+  "y": 2024,
+  "t": "Changes in Angiogenesis and Bone Turnover Markers in Patients with Gaucher Disease Developing Osteonecrosis",
+  "j": "Metabolites",
+  "d": "10.3390/metabo14110601",
+  "w": "146 patients: two blood markers (MMP-9 and VEGF-C) that may warn of osteonecrosis",
+  "l": "Summary",
+  "g": "Blood markers"
+ },
+ {
+  "a": "Deegan",
+  "y": 2011,
+  "t": "Osseous Manifestations of Adult Gaucher Disease in the Era of Enzyme Replacement Therapy",
+  "j": "Medicine",
+  "d": "10.1097/MD.0b013e3182057be4",
+  "w": "UK, 100 treated adults: 43% had osteonecrosis and 28% a break from weak bone",
+  "l": "Summary",
+  "g": "Osteonecrosis"
+ },
+ {
+  "a": "Devigili",
+  "y": 2017,
+  "t": "Chronic pain in Gaucher disease: skeletal or neuropathic origin?",
+  "j": "Orphanet J Rare Dis",
+  "d": "10.1186/s13023-017-0700-7",
+  "w": "25 patients: pain that looks like nerve pain, so more enzyme may not be the answer",
+  "l": "Summary",
+  "g": "Treatment"
  },
  {
   "a": "Dinur",
@@ -51,7 +126,8 @@
   "j": "Int J Mol Sci",
   "d": "10.3390/ijms24043945",
   "w": "Israel: reasons to start treatment, including spinal compression without pain",
-  "l": "Parts of the full paper"
+  "l": "Parts of the full paper",
+  "g": "Blood markers"
  },
  {
   "a": "Gary",
@@ -60,7 +136,38 @@
   "j": "Expert Rev Endocrinol Metab",
   "d": "10.1080/17446651.2018.1445524",
   "w": "Usual starting doses, who can lower the dose, and the table of treatment goals",
-  "l": "Parts of the full paper"
+  "l": "Parts of the full paper",
+  "g": "Treatment"
+ },
+ {
+  "a": "Germann",
+  "y": 2023,
+  "t": "Performance of a deep convolutional neural network for MRI-based vertebral body measurements and insufficiency fracture detection",
+  "j": "Eur Radiol",
+  "d": "10.1007/s00330-022-09354-6",
+  "w": "AI that finds spine fractures on MRI in general patients, to reuse here",
+  "l": "Summary",
+  "g": "AI"
+ },
+ {
+  "a": "Grabowski",
+  "y": 2025,
+  "t": "Challenges in Gaucher disease: Perspectives from an expert panel",
+  "j": "Molecular Genetics and Metabolism",
+  "d": "10.1016/j.ymgme.2025.109074",
+  "w": "Expert panel on open problems, including why bone density scans alone are not enough",
+  "l": "Summary",
+  "g": "Treatment"
+ },
+ {
+  "a": "Hou",
+  "y": 2023,
+  "t": "Use of IDEAL-IQ in Quantifying Femoral Bone Marrow Involvement in Gaucher Disease",
+  "j": "J Comput Assist Tomogr",
+  "d": "10.1097/RCT.0000000000001452",
+  "w": "Thigh marrow fat in 23 treated adults, with and without bone complications",
+  "l": "Summary",
+  "g": "Marrow and MRI"
  },
  {
   "a": "Hughes",
@@ -69,7 +176,8 @@
   "j": "J Bone Miner Res",
   "d": "10.1002/jbmr.3734",
   "w": "Expert review of bone disease: bright spots, young marrow, limits of bone density scans",
-  "l": "Parts of the full paper"
+  "l": "Parts of the full paper",
+  "g": "Marrow and MRI"
  },
  {
   "a": "Javier",
@@ -77,8 +185,9 @@
   "t": "Vertebral fractures in Gaucher disease type I: data from the French \"Observatoire\" on Gaucher disease (FROG)",
   "j": "Osteoporos Int",
   "d": "10.1007/s00198-010-1342-y",
-  "w": "France, 105 adults: how common silent broken spine bones are",
-  "l": "Summary"
+  "w": "France, 105 adults: how common silent spine fractures are",
+  "l": "Summary",
+  "g": "Fractures"
  },
  {
   "a": "Khan",
@@ -87,7 +196,18 @@
   "j": "J Bone Miner Res",
   "d": "10.1002/jbmr.1680",
   "w": "Registry, 5,894 patients: anemia and osteonecrosis; bone density and fractures",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Fractures"
+ },
+ {
+  "a": "Kishnani",
+  "y": 2022,
+  "t": "Screening, patient identification, evaluation, and treatment in patients with Gaucher disease: Results from a Delphi consensus",
+  "j": "Molecular Genetics and Metabolism",
+  "d": "10.1016/j.ymgme.2021.12.009",
+  "w": "Expert consensus of 65 statements. We could read only the summary",
+  "l": "Summary",
+  "g": "Treatment"
  },
  {
   "a": "Maas",
@@ -96,7 +216,38 @@
   "j": "Br J Radiol",
   "d": "10.1259/bjr.75.suppl_1.750013",
   "w": "Why falling marrow fat can mean returning disease",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
+  "a": "Maas",
+  "y": 2003,
+  "t": "Quantification of Bone Involvement in Gaucher Disease: MR Imaging Bone Marrow Burden Score as an Alternative to Dixon Quantitative Chemical Shift MR Imaging—Initial Experience",
+  "j": "Radiology",
+  "d": "10.1148/radiol.2292020296",
+  "w": "The bone marrow burden (BMB) score",
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
+  "a": "Mariani",
+  "y": 2016,
+  "t": "Standardization of MRI and Scintigraphic Scores for Assessing the Severity of Bone Marrow Involvement in Adult Patients With Type 1 Gaucher Disease",
+  "j": "American Journal of Roentgenology",
+  "d": "10.2214/AJR.15.15294",
+  "w": "51 patients: putting the main MRI scores on one scale",
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
+  "a": "Meddeb",
+  "y": 2025,
+  "t": "Bone involvement in Gaucher disease: Data from a North African registry",
+  "j": "Reumatología Clínica (English Edition)",
+  "d": "10.1016/j.reumae.2025.501996",
+  "w": "Tunisia, 74 patients: bone disease in 65%, with late diagnosis and limited treatment",
+  "l": "Summary",
+  "g": "Osteonecrosis"
  },
  {
   "a": "Mistry",
@@ -105,7 +256,28 @@
   "j": "Br J Haematol",
   "d": "10.1111/j.1365-2141.2009.07872.x",
   "w": "Registry, 2,700 patients: risk after the spleen is removed",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Osteonecrosis"
+ },
+ {
+  "a": "Poll",
+  "y": 2011,
+  "t": "Whole body MRI in type I Gaucher patients: Evaluation of skeletal involvement",
+  "j": "Blood Cells, Molecules, and Diseases",
+  "d": "10.1016/j.bcmd.2010.10.005",
+  "w": "39 adults, whole-body MRI: the shoulder is often affected and rarely scanned",
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
+  "a": "Roca",
+  "y": 2007,
+  "t": "S-MRI score: A simple method for assessing bone marrow involvement in Gaucher disease",
+  "j": "European Journal of Radiology",
+  "d": "10.1016/j.ejrad.2006.11.024",
+  "w": "The Spanish MRI (S-MRI) score",
+  "l": "Summary",
+  "g": "Marrow and MRI"
  },
  {
   "a": "Schmeel",
@@ -114,7 +286,38 @@
   "j": "J Magn Reson Imaging",
   "d": "10.1002/jmri.26748",
   "w": "Measuring error for marrow fat, ±3.4 points, from the spine of 24 adults",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
+  "a": "Tenenbaum",
+  "y": 2024,
+  "t": "A machine learning model for early diagnosis of type 1 Gaucher disease using real-life data",
+  "j": "Journal of Clinical Epidemiology",
+  "d": "10.1016/j.jclinepi.2024.111517",
+  "w": "Israel, 264 patients: an AI that spots Gaucher disease a median of 2.8 years earlier",
+  "l": "Summary",
+  "g": "AI"
+ },
+ {
+  "a": "Valero-Tena",
+  "y": 2023,
+  "t": "Advantages of digital technology in the assessment of bone marrow involvement in Gaucher's disease",
+  "j": "Front. Med.",
+  "d": "10.3389/fmed.2023.1098472",
+  "w": "Spain, 131 patients and 441 scans: a set way to report MRI, and an AI that predicts bone disease",
+  "l": "Summary",
+  "g": "AI"
+ },
+ {
+  "a": "van Dussen",
+  "y": 2014,
+  "t": "Evaluation of an imaging biomarker, Dixon quantitative chemical shift imaging, in Gaucher disease: lessons learned",
+  "j": "J of Inher Metab Disea",
+  "d": "10.1007/s10545-014-9726-3",
+  "w": "What can mislead a marrow fat measurement",
+  "l": "Summary",
+  "g": "Marrow and MRI"
  },
  {
   "a": "Wenstrup",
@@ -123,7 +326,28 @@
   "j": "Blood",
   "d": "10.1182/blood-2003-11-3854",
   "w": "The trial of a bone-strengthening drug in Gaucher disease",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Fractures"
+ },
+ {
+  "a": "Wilson",
+  "y": 2023,
+  "t": "Development of a rare disease algorithm to identify persons at risk of Gaucher disease using electronic health records in the United States",
+  "j": "Orphanet J Rare Dis",
+  "d": "10.1186/s13023-023-02868-2",
+  "w": "US records: an AI that finds people who may have undiagnosed Gaucher disease",
+  "l": "Summary",
+  "g": "AI"
+ },
+ {
+  "a": "Yu",
+  "y": 2024,
+  "t": "Deep learning-based quantification of osteonecrosis using magnetic resonance images in Gaucher disease",
+  "j": "Bone",
+  "d": "10.1016/j.bone.2024.117142",
+  "w": "Cambridge: the first AI to measure Gaucher osteonecrosis, taught on 364 outlined scans",
+  "l": "Summary",
+  "g": "AI"
  },
  {
   "a": "Zimran",
@@ -132,6 +356,17 @@
   "j": "J Clin Med",
   "d": "10.3390/jcm12062220",
   "w": "Marrow fat in adults on low-dose treatment, and why women can have less",
-  "l": "Summary"
+  "l": "Summary",
+  "g": "Marrow and MRI"
+ },
+ {
+  "a": "Zimran",
+  "y": 2026,
+  "t": "Improvement of Bone Mineral Density in Patients with Type 1 Gaucher Disease Treated with Velaglucerase Alfa: Results from Clinical Studies",
+  "j": "JCM",
+  "d": "10.3390/jcm15072537",
+  "w": "21 patients on velaglucerase: the marrow score improved, bone density did not clearly",
+  "l": "Summary",
+  "g": "Fractures"
  }
 ]

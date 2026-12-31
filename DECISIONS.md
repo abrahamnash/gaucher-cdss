@@ -2,26 +2,46 @@
 
 Written 31 December 2026 from published papers, mostly found through PubMed. An AI wrote it. No Gaucher doctor has checked it.
 
-**Osteonecrosis** is bone that has died because it lost its blood supply. **Vertebral fracture** means a broken or squashed spine bone. **Enzyme treatment** means regular infusions that replace the enzyme missing in Gaucher disease.
+**Osteonecrosis** is bone that has lost its blood supply. **Vertebral fracture** means a broken or squashed spine bone. **Enzyme treatment** means regular infusions that replace the enzyme missing in Gaucher disease.
+
+## New: France's 2025 national protocol
+
+It answers several things this page first left open ([Camou 2025](https://doi.org/10.1186/s13023-025-03980-1), read in part). In our own words:
+
+| Question | What it says |
+| --- | --- |
+| **When to start in adults?** | One reason is enough. Bone damage counts, and osteonecrosis is part of that. So do platelets under 50, hemoglobin of 10 or less, low bone density, and a very large or painful spleen. Platelets of 50 to 100 are judged case by case |
+| **What to check after a change of dose or timing?** | Clinic and blood tests every 3 months for a year, with imaging at 6 or 12 months if needed |
+| **How often once stable and at goal?** | Blood count every 6 months, markers yearly, bone MRI and bone density every 3 to 4 years |
+| **Does a higher dose help?** | Going above 60 units per kg every 2 weeks has not been shown to |
+| **How long until it works?** | Anemia 12 to 24 months, marrow on MRI within 24, bone density after 24 |
+
+**What it changes:** silent osteonecrosis on a scan can by itself be a published reason to treat. That is the strongest support yet for the consultant's idea. The tool now uses these lines, beside Israel's.
+
+Other new evidence, now in the tool:
+
+- **Pain may come from nerves.** In 13 of 25 patients in one clinic, pain looked nerve-like, so more enzyme may not help it ([Devigili 2017](https://doi.org/10.1186/s13023-017-0700-7)).
+- **Everyday scans often can't be scored.** Of 20 French patients, 7 spine scans and 1 thigh scan were good enough ([Bengherbia 2024](https://doi.org/10.3390/jcm13102926)). Agree one way of scanning first.
+- **An ordinary scan can't replace a fat map** ([Aparisi Gómez 2026](https://doi.org/10.1186/s41747-026-00865-1)).
 
 ## The short answer
 
 1. **The consultant's idea holds up best before treatment starts.** In the UK group of 250 people, first episodes of osteonecrosis came at 24 per 1,000 person-years without treatment and 5 per 1,000 with it ([D'Amore 2021](https://doi.org/10.1186/s13023-021-02034-6)). Finding silent bone damage in someone who is only being watched could bring treatment forward.
 2. **Vertebral fractures deserve a place beside it.** In a French group, 16 of 105 adults had one, and most felt no back pain from it ([Javier 2011](https://doi.org/10.1007/s00198-010-1342-y)). Damage that is common and silent is what imaging is good at finding.
 3. **A vertebral fracture leads to a different decision.** In the UK group, Gaucher treatment was not linked to fewer fragility fractures. A 2019 expert review also found no evidence that it lowers fracture risk ([Hughes 2019](https://doi.org/10.1002/jbmr.3734)). So a fracture can support starting treatment, and raises the question of a bone-strengthening drug. It is weak grounds for raising the enzyme dose.
-4. **In stable treated people, dead bone is a poor thing to track.** It rarely changes. Marrow fat, new injury and the GlcSph blood test tell you more.
+4. **In stable treated people, osteonecrosis is a poor thing to track.** It rarely changes. Marrow fat, new injury and the GlcSph blood test tell you more.
 
-So the target is **silent bone damage at the moments when treatment is started, lowered or added to**, not the amount of dead bone at every visit.
+So the target is **silent bone damage at the moments when treatment is started, lowered or added to**, not the amount of osteonecrosis at every visit.
 
 ## The decisions consultants make
 
 | Decision | What guidance or practice uses | What a scan could add | Is a scan likely to change it? |
 | --- | --- | --- | --- |
 | **Start treatment, or keep watching?** | Symptoms, blood counts, organ size, bone disease and GlcSph. Israel's 1998 rules listed spinal compression even without pain. A 2023 update asks for bone pain or bone changes on imaging, with high GlcSph ([Dinur 2023](https://doi.org/10.3390/ijms24043945)) | Silent osteonecrosis, silent vertebral fracture, low marrow fat | **Yes, the strongest case** |
-| **Add a bone-strengthening drug?** | Bone density and fractures. One randomized trial of 34 adults showed alendronate raised spine bone density. It did not test fractures or heal dead bone ([Wenstrup 2004](https://doi.org/10.1182/blood-2003-11-3854)) | A silent vertebral fracture | **Yes** |
+| **Add a bone-strengthening drug?** | Bone density and fractures. One randomized trial of 34 adults showed alendronate raised spine bone density. It did not test fractures or heal osteonecrosis ([Wenstrup 2004](https://doi.org/10.1182/blood-2003-11-3854)) | A silent vertebral fracture | **Yes** |
 | **Space out or lower treatment in a stable adult?** | Meeting treatment goals. A French study found no significant difference in events over about six years ([Beydon 2026](https://doi.org/10.1111/joim.70079)) | Marrow fat before and after; past damage as a warning sign | **Possibly.** Not yet tested |
 | **Raise the dose or switch drug?** | Missed goals. The European goals include less marrow disease and no new osteonecrosis or fractures. They give no dose advice ([Biegstraaten 2018](https://doi.org/10.1016/j.bcmd.2016.10.008)) | Falling marrow fat, a new injury | **Possibly.** GlcSph may already say so |
-| **Operate on a damaged hip?** | Pain, collapse, and the size and place of the dead bone | Volume and position | **Yes,** but this is a hip surgeon's decision and not special to Gaucher |
+| **Operate on a damaged hip?** | Pain, collapse, and the size and place of the osteonecrosis | Volume and position | **Yes,** but this is a hip surgeon's decision and not special to Gaucher |
 
 All of these are in the Clinical Decision Atlas: geneti-051, 055, 072, 063 and 007.
 
@@ -73,6 +93,7 @@ Overlap of 1 is perfect. Each AI learned for about three minutes, so these are n
 
 ## What we could not settle
 
+- **The French protocol was read in part.** A doctor should check the lines above against it.
 - **The main US guidance is behind a paywall.** We read only the summaries of [Kishnani 2022](https://doi.org/10.1016/j.ymgme.2021.12.009), a consensus of 65 statements, and [Andersson 2005](https://doi.org/10.1097/01.gim.0000153660.88672.3c), which advises on dose. A doctor with access should check this page against both.
 - **How often a vertebral fracture has really led to a treatment change.** We found it on a list of reasons to start, but no count of how often it happens. The 50-chart review already in the plan would answer it.
-- **Vertebral fracture or bone death?** In Gaucher, dead bone can collapse, so one can cause the other. A scan report should say which it looks like, or that it can't tell.
+- **Vertebral fracture or osteonecrosis?** In Gaucher, osteonecrosis can collapse, so one can cause the other. A scan report should say which it looks like, or that it can't tell.
