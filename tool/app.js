@@ -242,6 +242,8 @@ $('#forDr').onclick=e=>tell(e.currentTarget,'a doctor who is not a Gaucher speci
 $('#askf').onsubmit=e=>{e.preventDefault();const q=$('#q').value.trim();if(q)tell($('#askb'),'a doctor who is not a Gaucher specialist',q.slice(0,400))};
 /* keep the chosen patient and what was typed if the page reloads */
 /*CHART*/
+/* what is inside: open on the workbench and under Method on the project page, folded away beside a chart */
+if(!REC_())$('#tech').open=true;if(!REC_()&&!LAB)$('#r-me').prepend($('#tech'));
 /* the workbench gathers every scan at the top, keeps the 3D view open, and ends with the reader's own files */
 if(LAB){$('#pick').innerHTML=PT.map((p,i)=>`<button type="button" data-i="${i}"><b>${p.real?'A real hip':p.time?p.t:'Make your own'}</b><span class="sm dim">${p.time||p.real?p.d:'Set the truth, then see if the tool finds it'}</span></button>`).join('');$('#pick').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};$('#c3').append($('#cube'));$('#c3').hidden=$('#cube').hidden=false;$('footer').before($('#v-today details'));for(const[k,t]of[['patient','The whole patient'],['decide','Where this leads'],['report','The note']])$('#v-'+k).insertAdjacentHTML('beforebegin',`<h2 class="secT">${t}</h2>`)}
 const start=d=>{if(LAB){DAYP.forEach(q=>READY.add(q[1]));return pick(d&&PT[d.now]?d.now:0)}if(REC_())DAYP.forEach(q=>READY.add(q[1]));today();Chart.mode();if(REC_()&&d&&PT[d.now]&&VS.includes(d.at)){pick(d.now,d.at);if(d.f)fill(d.f,PT[d.now])}else{if(!REC_()||innerWidth<=1080)fill({});view('today')}};const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({now,at,ready:[...READY],f:F()}));hot&&hot.ready?hot.ready(start):start(hot&&hot.data);

@@ -1,0 +1,13 @@
+<details class="card" id="tech"><summary>What is inside</summary>
+<div class="tk4"><div><i style="--n:1"></i><h3>It measures</h3><p>A small AI outlines marrow and osteonecrosis. The rest is counting.</p><small>U-Net neural network, {{ai.weights}} learned numbers, runs on your device</small></div>
+<div><i style="--n:2"></i><h3>It explains</h3><p>Tap a patch and it changes the picture, then asks the AI again. Every rule can be read, or set aside.</p><small>Perturbation, readable rules, “what if” search</small></div>
+<div><i style="--n:3"></i><h3>It puts it into words</h3><p>Fixed sentences. A language model rewrites them only when you ask.</p><small>Claude, by Anthropic. It never measures or decides</small></div>
+<div><i style="--n:4"></i><h3>It fits beside the chart</h3><p>Pictures first, detail one tap away, on a desktop or a phone.</p><small>Web page, WebGL 3D, reads FHIR hospital records</small></div></div>
+<details class="deep"><summary>The detail, and its limits</summary><dl>
+<dt>Training</dt><dd>{{ai.madePeople}} simulated patients and {{ai.realTrain}} real scans of other people. No Gaucher scans yet. The network sees three slices at a time.</dd>
+<dt>Doubt</dt><dd>Each point gets a confidence (softmax), not yet checked against reality. A change counts only if it is bigger than two scans of one person can differ.</dd>
+<dt>What an explanation proves</dt><dd>Changing the picture shows what this AI reacted to. It doesn’t prove the AI is right.</dd>
+<dt>The rules</dt><dd>Each finding goes under active, controlled or risk, with a paper. The tool counts findings and doesn’t weigh them. For each missing fact, it tries every possible result and shows what would change.</dd>
+<dt>The language model</dt><dd>It can also read a clinic note. A checker flags any number that isn’t in the patient’s data, but can’t catch every wrong word.</dd>
+<dt>Left out on purpose</dt><dd>Heat maps, which color where an AI looked and can convince when it is wrong. SHAP, which scores each fact’s pull on a prediction, because nothing here predicts.</dd>
+<dt>Sources</dt><dd>Real scans: <a href="https://doi.org/10.5281/zenodo.22688334">TotalSegmentator MRI dataset</a> (Wasserthal and Akinci D’Antonoli, version 3, CC BY 4.0). Claude (Opus 5.6) wrote the code, rules and text for Abraham Nash. No Gaucher doctor has checked it.</dd></dl></details></details>
