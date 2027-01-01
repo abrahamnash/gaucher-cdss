@@ -25,6 +25,10 @@ Last updated 31 December 2026. **Active.** Start here to pick it up in a new cha
 | 6 | **Check Claude's answers.** Collect 30 explanations and mark every invented or missing fact | New chat, then Abraham | No invented numbers in 30 | More than 1 in 30 invents a finding |
 | 7 | **Test it with wrong outlines.** Do people notice? Do this as a study, not as a feature | Later | A count of who corrected it | |
 
+## Don't make this repository public
+
+Abraham wants it private for now (1 January 2027). If that changes, **copy it into a brand-new repository and open that one.** GitHub can still show removed versions of this one to anyone who has their ID, and its activity log lists the IDs. Delete this section from the copy.
+
 ## What we decided
 
 - **Three pages, three jobs.** The project page may be dramatic. The record version must be calm: no opening, no story, nothing extra to open. The workbench is for looking and playing: imaging first, everything on one page.
