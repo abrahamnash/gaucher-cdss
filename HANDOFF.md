@@ -1,11 +1,11 @@
 # Handoff: Gaucher bone
 
-Last updated 31 December 2026. **Active.** Start here to pick it up in a new chat.
+Last updated 1 January 2027. **Active.** Start here to pick it up in a new chat.
 
 ## Where it stands
 
 - **It works from start to finish on four example patients,** in three pages built from the same parts. [`README.md`](README.md) shows them.
-- **Three private pages in Claude,** where the language layer also works:
+- **Three pages in Claude, which may not open for you yet,** where the language layer also works:
   - Project page: https://claude.ai/artifact/VHKyVhhR3kUsFKU2sL7qMd. It also holds one openly licensed real hip scan, which is not in this repo.
   - Record version: https://claude.ai/artifact/AvVw1VSBrcrZsw8QhH2YbL
   - Imaging workbench: https://claude.ai/artifact/87RkGuCxxWS6SqKr6uBTpy. It holds the same real scan.
@@ -24,10 +24,6 @@ Last updated 31 December 2026. **Active.** Start here to pick it up in a new cha
 | 5 | **Add the spine:** bone height for fractures, and marrow fat. Reuse a proven approach | New chat | It finds fractures about as well as published tools | |
 | 6 | **Check Claude's answers.** Collect 30 explanations and mark every invented or missing fact | New chat, then Abraham | No invented numbers in 30 | More than 1 in 30 invents a finding |
 | 7 | **Test it with wrong outlines.** Do people notice? Do this as a study, not as a feature | Later | A count of who corrected it | |
-
-## Don't make this repository public
-
-Abraham wants it private for now (1 January 2027). If that changes, **copy it into a brand-new repository and open that one.** GitHub can still show removed versions of this one to anyone who has their ID, and its activity log lists the IDs. Delete this section from the copy.
 
 ## What we decided
 
@@ -71,7 +67,6 @@ Abraham chose to put everything in place first, because working with real patien
 - No scans of real people in this repo, and no patient data anywhere. Research use only.
 - Name and link guidelines. Don't copy their text.
 - The decision analysis is the work of AI, not a doctor.
-- **Planning notes stay out of this repo.** Abraham keeps them privately.
 
 ## Things that would trip you up
 
